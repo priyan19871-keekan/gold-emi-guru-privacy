@@ -35,10 +35,10 @@ not receive or store your fingerprint, face data, PIN, or device password.
 The app does not include advertising, analytics, or automatic crash-reporting
 features. It does not automatically send loan details to the developer.
 
-If you select the feedback option, the app opens an email application with the
-developer's contact address. You decide whether to send the email and what to
-include, including any loan details. Your email provider will handle the
-message under its own privacy terms.
+This opens your email app so you can send us a message. Sending is optional,
+and you control its contents. Please do not share loan details or other
+personal data. The developer is not responsible for any such information you
+choose to share.
 
 Android and services used to distribute the app or provide device
 authentication may process information under their own terms and privacy
