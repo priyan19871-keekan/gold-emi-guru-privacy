@@ -35,7 +35,7 @@ not receive or store your fingerprint, face data, PIN, or device password.
 The app does not include advertising, analytics, or automatic crash-reporting
 features. It does not automatically send loan details to the developer.
 
-This opens your email app so you can send us a message. Sending is optional,
+The feedback option opens your email app so you can send us a message. Sending is optional,
 and you control its contents. Please do not share loan details or other
 personal data. The developer is not responsible for any such information you
 choose to share.
